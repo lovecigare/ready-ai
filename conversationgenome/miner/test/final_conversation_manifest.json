@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-05-19T19:12:33.605792",
+  "pairs": [
+    {
+      "task_id": "0_0_conversation_tagging",
+      "task_path": "conversationgenome/miner/test/final_conversation_task.json",
+      "ground_truth_path": "conversationgenome/miner/test/final_conversation_ground_truth.json",
+      "pair_path": "conversationgenome/miner/test/final_conversation_pair.json"
+    }
+  ]
+}

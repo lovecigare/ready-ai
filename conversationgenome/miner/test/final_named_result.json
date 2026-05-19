@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-05-16T08:37:10.455072",
+  "task_type": "named_entities_extraction",
+  "result": {
+    "tags": [
+      "councilmember lin",
+      "eddie lin",
+      "dan strauss",
+      "dionne foster",
+      "joy hollingsworth",
+      "alexis mercedes rinck",
+      "seattle municipal code",
+      "cb 121195",
+      "seattle",
+      "seattle city council",
+      "land use and sustainability committee",
+      "city hall"
+    ],
+    "vectors": null,
+    "tag_count": 12,
+    "candidate_count": 12,
+    "original_tag_count": 14,
+    "max_final_tags": 16
+  }
+}

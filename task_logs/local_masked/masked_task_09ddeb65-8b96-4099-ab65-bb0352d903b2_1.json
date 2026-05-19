@@ -1,0 +1,41 @@
+{
+  "mode": "test",
+  "api_version": 2.1,
+  "guid": "HIDDEN",
+  "bundle_guid": "HIDDEN",
+  "type": "conversation_tagging",
+  "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+  "input": {
+    "guid": "HIDDEN",
+    "input_type": "conversation",
+    "data": {
+      "window_idx": -1,
+      "window": [
+        [
+          0,
+          "put the lime in the coconut as well . . ."
+        ],
+        [
+          1,
+          "nah , plain cuba libre , that is what we drank yesterday at the theater ."
+        ],
+        [
+          0,
+          "i prefer mojitos . watermelon or cucumber ."
+        ],
+        [
+          1,
+          "those are really yummy too , but not my favorite ."
+        ]
+      ],
+      "participants": []
+    },
+    "input_categories": null
+  },
+  "prompt_chain": [
+    {
+      "prompt_template": "Analyze conversation in terms of topic interests of the participants. Analyze the conversation where <p0> has the questions and <p1> has the answers. Return comma-delimited tags. Only return the tags without any English commentary."
+    }
+  ],
+  "example_output": null
+}

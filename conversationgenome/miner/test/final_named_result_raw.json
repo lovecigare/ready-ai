@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-05-16T08:37:10.454578",
+  "task_type": "named_entities_extraction",
+  "result": {
+    "tags": [
+      "seattle",
+      "seattle city council",
+      "land use and sustainability committee",
+      "city hall",
+      "councilmember lin",
+      "eddie lin",
+      "dan strauss",
+      "dionne foster",
+      "joy hollingsworth",
+      "alexis mercedes rinck",
+      "cb 121195",
+      "seattle municipal code",
+      "23.42.054",
+      "23.42.056"
+    ],
+    "vectors": null
+  }
+}

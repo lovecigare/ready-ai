@@ -1,0 +1,497 @@
+[
+  {
+    "bundle_guid": "add6f8ec-fa6d-4141-b3ea-4cacb835e29c",
+    "ground_truth_tags": [
+      "hunting",
+      "cheetah chasing",
+      "fitness",
+      "remodeling homes",
+      "high school track/running",
+      "seasonality",
+      "meat consumption/food preferences",
+      "prime rib",
+      "food preferences",
+      "homemade canning",
+      "jam canning",
+      "whittling/crafting",
+      "football",
+      "playing sports"
+    ],
+    "tasks": [
+      {
+        "task_guid_real": "c27a7da1-7677-49da-94e5-647ae03cc81d",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 0,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "hi , how are you doing ? i am getting ready to do some cheetah chasing to stay in shape ."
+          ],
+          [
+            1,
+            "you must be very fast . hunting is one of my favorite hobbies ."
+          ],
+          [
+            0,
+            "i am ! for my hobby i like to do canning or some whittling ."
+          ],
+          [
+            1,
+            "i also remodel homes when i am not out bow hunting ."
+          ],
+          [
+            0,
+            "that is neat . when i was in high school i placed 6th in 100m dash !"
+          ],
+          [
+            1,
+            "that is awesome . do you have a favorite season or time of year ?"
+          ],
+          [
+            0,
+            "i do not . but i do have a favorite meat since that is all i eat exclusively ."
+          ],
+          [
+            1,
+            "what is your favorite meat to eat ?"
+          ],
+          [
+            0,
+            "i would have to say its prime rib . do you have any favorite foods ?"
+          ],
+          [
+            1,
+            "i like chicken or macaroni and cheese ."
+          ]
+        ],
+        "miner_tags": [
+          "home remodeling",
+          "chicken",
+          "seasonality",
+          "macaroni and cheese",
+          "food preferences",
+          "exclusive diet",
+          "prime rib",
+          "meat",
+          "cheetah chasing",
+          "hunting",
+          "whittling"
+        ],
+        "original_tags": [
+          "cheetah chasing",
+          "macaroni and cheese",
+          "prime rib",
+          "hunting",
+          "meat",
+          "chicken",
+          "whittling",
+          "fast running",
+          "food preferences",
+          "exclusive diet",
+          "home remodeling",
+          "seasonality"
+        ]
+      },
+      {
+        "task_guid_real": "6ec2f64e-ed2a-45e3-9968-107caa2abe9d",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 1,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "i would have to say its prime rib . do you have any favorite foods ?"
+          ],
+          [
+            1,
+            "i like chicken or macaroni and cheese ."
+          ],
+          [
+            0,
+            "do you have anything planned for today ? i think i am going to do some canning ."
+          ],
+          [
+            1,
+            "i am going to watch football . what are you canning ?"
+          ],
+          [
+            0,
+            "i think i will can some jam . do you also play footfall for fun ?"
+          ],
+          [
+            1,
+            "if i have time outside of hunting and remodeling homes . which is not much !"
+          ]
+        ],
+        "miner_tags": [
+          "chicken",
+          "macaroni and cheese",
+          "football",
+          "food preferences",
+          "favorite foods",
+          "remodeling homes",
+          "jam",
+          "watching football",
+          "canning",
+          "hunting",
+          "plans for today"
+        ],
+        "original_tags": [
+          "favorite foods",
+          "macaroni and cheese",
+          "remodeling homes",
+          "prime rib",
+          "chicken",
+          "canning",
+          "football",
+          "hunting",
+          "jam",
+          "food preferences",
+          "plans for today",
+          "watching football"
+        ]
+      }
+    ],
+    "final_scores": [
+      {
+        "uid": 1,
+        "uuid": "46c092d9-5513-4000-867b-3cab3aed7120",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.5162063053059796,
+        "final_miner_score": 0.5162063053059796
+      },
+      {
+        "uid": 2,
+        "uuid": "572bd448-93b1-49c7-b2e8-439e54701a52",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.5307914954699912,
+        "final_miner_score": 0.5307914954699912
+      }
+    ],
+    "rank_scores": [
+      0.5162063053059796,
+      0.5307914954699912
+    ],
+    "conversation_id": "0"
+  },
+  {
+    "bundle_guid": "ca1ceab2-c4f4-4fae-9e35-95be7af5840b",
+    "ground_truth_tags": [
+      "family",
+      "game_of_thrones",
+      "drinking_iced_tea",
+      "work_research_mermaids",
+      "website_design",
+      "technology",
+      "computer_time",
+      "hobbies_free_diving",
+      "mother_relationship",
+      "hanging_with_mother",
+      "mermaids_fascination"
+    ],
+    "tasks": [
+      {
+        "task_guid_real": "4c01d5f8-4b05-4d5d-ab14-e418548e8a1f",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 0,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "hi , how are you doing today ?"
+          ],
+          [
+            1,
+            "i am spending time with my 4 sisters what are you up to"
+          ],
+          [
+            0,
+            "wow , four sisters . just watching game of thrones ."
+          ],
+          [
+            1,
+            "that is a good show i watch that while drinking iced tea"
+          ],
+          [
+            0,
+            "i agree . what do you do for a living ?"
+          ],
+          [
+            1,
+            "i am a researcher i am researching the fact that mermaids are real"
+          ],
+          [
+            0,
+            "interesting . i am a website designer . pretty much spend all my time on the computer ."
+          ],
+          [
+            1,
+            "that is cool my mom does the same thing"
+          ],
+          [
+            0,
+            "that is awesome . i have always had a love for technology ."
+          ],
+          [
+            1,
+            "tell me more about yourself"
+          ]
+        ],
+        "miner_tags": [
+          "beverages",
+          "television",
+          "occupation",
+          "mermaids",
+          "gaming",
+          "game of thrones",
+          "family",
+          "sisters",
+          "research",
+          "website design",
+          "technology"
+        ],
+        "original_tags": [
+          "game of thrones",
+          "website design",
+          "iced tea",
+          "sisters",
+          "research",
+          "mermaids",
+          "technology",
+          "gaming",
+          "television",
+          "beverages",
+          "family",
+          "occupation"
+        ]
+      },
+      {
+        "task_guid_real": "274652eb-ea6b-4b9b-9e60-5b942762d091",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 1,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "that is awesome . i have always had a love for technology ."
+          ],
+          [
+            1,
+            "tell me more about yourself"
+          ],
+          [
+            0,
+            "i really enjoy free diving , how about you , have any hobbies ?"
+          ],
+          [
+            1,
+            "i enjoy hanging with my mother she is my best friend"
+          ],
+          [
+            0,
+            "that is nice . moms are pretty cool too ."
+          ],
+          [
+            1,
+            "i am also fascinated with mermaids"
+          ]
+        ],
+        "miner_tags": [
+          "mermaids",
+          "mother",
+          "technology"
+        ],
+        "original_tags": [
+          "technology",
+          "hobbies",
+          "mother",
+          "mermaids",
+          "free-diving",
+          "family/relationships"
+        ]
+      }
+    ],
+    "final_scores": [
+      {
+        "uid": 1,
+        "uuid": "0ed2a61a-a739-4eb8-ba12-1e074c033f10",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.4991689459444265,
+        "final_miner_score": 0.4991689459444265
+      },
+      {
+        "uid": 2,
+        "uuid": "40434a0f-a903-4453-bc92-047024b00b2c",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.4544154927723328,
+        "final_miner_score": 0.4316947181337161
+      }
+    ],
+    "rank_scores": [
+      0.4991689459444265,
+      0.4316947181337161
+    ],
+    "conversation_id": "1"
+  },
+  {
+    "bundle_guid": "09ddeb65-8b96-4099-ab65-bb0352d903b2",
+    "ground_truth_tags": [
+      "music:beatles",
+      "humor/standup",
+      "icebreaking/socializing",
+      "tv shows",
+      "family/relationship issues",
+      "col a/cuba libre",
+      "mixed drinks/cocktails",
+      "rum",
+      "coke/cola",
+      "lime+coconut",
+      "mojitos",
+      "watermelon",
+      "cucumber",
+      "theater"
+    ],
+    "tasks": [
+      {
+        "task_guid_real": "4c20d6d6-6969-44dd-b904-f480adc8b0a0",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 0,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "we all live in a yellow submarine , a yellow submarine . morning !"
+          ],
+          [
+            1,
+            "hi ! that is a great line for my next stand up ."
+          ],
+          [
+            0,
+            "lol . i am shy , anything to break the ice , and i am a beatles fan ."
+          ],
+          [
+            1,
+            "i can tell . i am not , you can see me in some tv shows"
+          ],
+          [
+            0,
+            "really ? what shows ? i like tv , it makes me forget i do not like my family"
+          ],
+          [
+            1,
+            "wow , i wish i had a big family . i grew up in a very small town ."
+          ],
+          [
+            0,
+            "i did too . i do not get along with mine . they have no class ."
+          ],
+          [
+            1,
+            "just drink some cola with rum and you will forget about them !"
+          ],
+          [
+            0,
+            "put the lime in the coconut as well . . ."
+          ],
+          [
+            1,
+            "nah , plain cuba libre , that is what we drank yesterday at the theater ."
+          ]
+        ],
+        "miner_tags": [
+          "small town",
+          "tv shows",
+          "icebreakers",
+          "the beatles",
+          "family relationships",
+          "alcohol",
+          "music",
+          "shyness",
+          "cola",
+          "cuba libre"
+        ],
+        "original_tags": [
+          "small town",
+          "cuba libre",
+          "tv shows",
+          "cola",
+          "the beatles",
+          "family relationships",
+          "stand-up comedy",
+          "mocktails/rum drinks",
+          "music",
+          "icebreakers",
+          "shyness",
+          "alcohol"
+        ]
+      },
+      {
+        "task_guid_real": "6816c93f-f837-496c-99b3-c0fa8dd852b6",
+        "task_guid_sent_to_miner": "HIDDEN",
+        "window_idx_real": 1,
+        "window_idx_sent_to_miner": -1,
+        "window": [
+          [
+            0,
+            "put the lime in the coconut as well . . ."
+          ],
+          [
+            1,
+            "nah , plain cuba libre , that is what we drank yesterday at the theater ."
+          ],
+          [
+            0,
+            "i prefer mojitos . watermelon or cucumber ."
+          ],
+          [
+            1,
+            "those are really yummy too , but not my favorite ."
+          ]
+        ],
+        "miner_tags": [
+          "drinks",
+          "cucumber",
+          "lime",
+          "coconut",
+          "watermelon",
+          "mojitos",
+          "cocktails",
+          "cuba libre"
+        ],
+        "original_tags": [
+          "cuba libre",
+          "lime",
+          "coconut",
+          "mojitos",
+          "watermelon",
+          "cucumber",
+          "cocktails",
+          "drinks"
+        ]
+      }
+    ],
+    "final_scores": [
+      {
+        "uid": 1,
+        "uuid": "8712e5e7-0517-423d-b861-0b91686c0db2",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.4960451751517658,
+        "final_miner_score": 0.4960451751517658
+      },
+      {
+        "uid": 2,
+        "uuid": "e1197146-d599-4b74-a6f3-3fc575c273ef",
+        "hotkey": "local-miner-hotkey",
+        "adjustedScore": 0.5989363667389016,
+        "final_miner_score": 0.5989363667389016
+      }
+    ],
+    "rank_scores": [
+      0.4960451751517658,
+      0.5989363667389016
+    ],
+    "conversation_id": "2"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-05-16T08:23:04.225526",
+  "task_type": "webpage_metadata_generation",
+  "result": {
+    "tags": [
+      "boston planning and development agency (bpda)",
+      "board of directors",
+      "chairman",
+      "priscilla rojas",
+      "timothy burke",
+      "brian golden",
+      "governor’s office",
+      "interim leadership",
+      "agency governance",
+      "inclusionary zoning",
+      "affordable housing",
+      "housing policy",
+      "affordable housing finance",
+      "financial incentives",
+      "market-rate development",
+      "sea level rise",
+      "coastal flooding",
+      "riverine flooding",
+      "flood risk scenarios",
+      "inundation mapping"
+    ],
+    "vectors": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "mode": "test",
+  "api_version": 2.1,
+  "guid": "HIDDEN",
+  "bundle_guid": "HIDDEN",
+  "type": "conversation_tagging",
+  "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+  "input": {
+    "guid": "HIDDEN",
+    "input_type": "conversation",
+    "data": {
+      "window_idx": -1,
+      "window": [
+        [
+          0,
+          "we all live in a yellow submarine , a yellow submarine . morning !"
+        ],
+        [
+          1,
+          "hi ! that is a great line for my next stand up ."
+        ],
+        [
+          0,
+          "lol . i am shy , anything to break the ice , and i am a beatles fan ."
+        ],
+        [
+          1,
+          "i can tell . i am not , you can see me in some tv shows"
+        ],
+        [
+          0,
+          "really ? what shows ? i like tv , it makes me forget i do not like my family"
+        ],
+        [
+          1,
+          "wow , i wish i had a big family . i grew up in a very small town ."
+        ],
+        [
+          0,
+          "i did too . i do not get along with mine . they have no class ."
+        ],
+        [
+          1,
+          "just drink some cola with rum and you will forget about them !"
+        ],
+        [
+          0,
+          "put the lime in the coconut as well . . ."
+        ],
+        [
+          1,
+          "nah , plain cuba libre , that is what we drank yesterday at the theater ."
+        ]
+      ],
+      "participants": []
+    },
+    "input_categories": null
+  },
+  "prompt_chain": [
+    {
+      "prompt_template": "Analyze conversation in terms of topic interests of the participants. Analyze the conversation where <p0> has the questions and <p1> has the answers. Return comma-delimited tags. Only return the tags without any English commentary."
+    }
+  ],
+  "example_output": null
+}

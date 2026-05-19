@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-05-16T08:37:10.454578",
+  "task_type": "named_entities_extraction",
+  "task": {
+    "mode": "testnet",
+    "api_version": 2.1,
+    "guid": "HIDDEN",
+    "bundle_guid": "HIDDEN",
+    "type": "named_entities_extraction",
+    "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+    "input": {
+      "guid": "HIDDEN",
+      "input_type": "document",
+      "data": {
+        "window_idx": -1,
+        "window": [
+          [
+            0,
+            "Seattle Council Committee Report\nLand Use and Sustainability Committee\nCouncil Chamber, City Hall\nWednesday, April 15, 2026, 9:30 AM\n600 4th Avenue\nSeattle, WA 98104\nThis meeting also constitutes a meeting of the City Council, provided that the meeting shall be conducted as a\ncommittee meeting under the Council Rules and Procedures, and Council action shall be limited to committee\nbusiness.\nPlease Note: Times listed are estimated\nA. Call To Order\nMeeting Start Time: 9:32 a.m.\nPresiding Officer: Councilmember Lin\nPresent: 5 - Eddie Lin, Dan Strauss, Dionne Foster, Joy Hollingsworth,Alexis Mercedes Rinck\nB. Approval of the Agenda\nC. Public Comment\nD. Items of Business\n1. CB 121195 An ordinance relating to land use and zoning; adopting interim provisions\nto expand the capacity of transitional encampments; and amending\nSections 23.42.054 and 23.42.056 of the Seattle Municipal Code.\nThe Council Bill (CB) was discussed.\n2. CB 121196 An ordinance relating to land use and zoning; rezoning cert"
+          ]
+        ],
+        "participants": null
+      }
+    },
+    "prompt_chain": [
+      {
+        "step": 0,
+        "id": "ner_001",
+        "crc": 1321322,
+        "title": "Extract named entities from documents",
+        "name": "extract_named_entities",
+        "description": "Identifies and extracts named entities from provided documents.",
+        "type": "inference",
+        "input_path": "ner",
+        "prompt_template": "Extract all named entities from the provided document. Include the following entity types: PERSON, ORGANIZATION, LOCATION, and any other relevant entities. Return as comma-delimited list of entities with their types (e.g., 'John Smith (PERSON), ACM Corp (ORGANIZATION)). Only return the entities without any additional commentary.",
+        "output_variable": "extracted_entities",
+        "output_type": "List[str]"
+      }
+    ],
+    "example_output": {
+      "tags": [
+        "guitar",
+        "barn",
+        "farm",
+        "nashville"
+      ],
+      "type": "List[str]"
+    }
+  }
+}

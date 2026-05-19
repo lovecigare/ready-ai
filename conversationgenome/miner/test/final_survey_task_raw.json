@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-05-16T08:57:34.111040",
+  "task_type": "survey_tagging",
+  "task": {
+    "mode": "testnet",
+    "api_version": 2.1,
+    "guid": "HIDDEN",
+    "bundle_guid": "HIDDEN",
+    "type": "survey_tagging",
+    "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+    "input": {
+      "guid": "HIDDEN",
+      "input_type": "survey",
+      "data": {
+        "survey_question": "P9. Ud. dijo que su banco preferido es… (PROG. BANCO MENCIONADO EN P6) ¿Por qué razones prefiere ese banco? (RESPUESTA MULTIPLE, ESPONTÁNEA)",
+        "comment": "informa bien dan buena informaci!n de lo que necesite"
+      }
+    },
+    "prompt_chain": [
+      {
+        "step": 0,
+        "id": "12346546999",
+        "crc": 32132132,
+        "title": "Infer the survey answers from the given free-form comment",
+        "name": "infer_tags_for_survey_from_comment",
+        "description": "Returns selected survey answers from the content free-form comment and provided choices.",
+        "type": "inference",
+        "input_path": "survey",
+        "prompt_template": "You are given information regarding a survey response, the data is in json format with the following fields: [survey_question: str, comment: str]. Analyze a participant's free-form survey comment to identify all reasons substantiated by the text. The comment may be in any language. Return a comma-delimited list of tags that summarize the core reasons mentioned in the comment. Return only a flat list of tags in lowercase, separated by commas, with no explanations, formatting, or extra text. Example of required format: tag1, tag2, tag3",
+        "output_variable": "final_output",
+        "output_type": "List[str]"
+      }
+    ],
+    "example_output": {
+      "tags": [
+        "guitar",
+        "barn",
+        "farm",
+        "nashville"
+      ],
+      "type": "List[str]"
+    }
+  }
+}

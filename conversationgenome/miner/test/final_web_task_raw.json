@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-05-16T08:23:04.225526",
+  "task_type": "webpage_metadata_generation",
+  "task": {
+    "mode": "mainnet",
+    "api_version": 2.1,
+    "guid": "HIDDEN",
+    "bundle_guid": "HIDDEN",
+    "type": "webpage_metadata_generation",
+    "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+    "input": {
+      "guid": "HIDDEN",
+      "input_type": "webpage_markdown",
+      "data": {
+        "window": [
+          [
+            0,
+            "The chairman of the Boston Planning & Development Agency’s board of directors since 2014 is retiring immediately and Priscilla Rojas has been named acting chair effective this afternoon’s monthly board meeting.\n\nTimothy Burke notified agency Director Brian Golden in a Dec. 6 letter that he’s leaving the board this month, five months after retiring from his full-time job.\n\n“Over the past few months I’ve been thinking about retirement from my position on the BPDA board so that I may travel more and avoid the snowy winters (Nor’easters) in Boston. In light of this, I wanted to share with you that two months ago I notified the governor’s office that my position on the board will become available. It’s time for me to step away from my responsibilities at the BPDA,” Burke wrote.\n\nBurke had been employed as CEO of a drug treatment agency, according to his BPDA bio. Previously he was an employee of the Boston Housing Authority.\n\nPriscilla Rojas, a board member since 2015, will serve as interim"
+          ],
+          [
+            0,
+            "[PDF] City of Boston Inclusionary Development Policy: Financial ...\nFeb 1, 2023 · Inclusionary zoning is a way in which communities can generate affordable housing through traditional market developments. Inclusionary ..."
+          ],
+          [
+            1,
+            "Climate Ready Boston Sea Level Rise Inundation\nFeb 19, 2023 · Potential coastal and riverine flooding in Boston under various sea level rise scenarios (9-inch in 2030s, 21-inch in 2050s, and 36-inch in 2070s) at high tide and in the event of storms with an annual exceedance probability of 10 and 1 percent."
+          ]
+        ],
+        "participants": []
+      },
+      "input_categories": null
+    },
+    "prompt_chain": null,
+    "example_output": {
+      "tags": [
+        "guitar",
+        "barn",
+        "farm",
+        "nashville"
+      ],
+      "type": "List[str]"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "mode": "test",
+  "api_version": 2.1,
+  "guid": "HIDDEN",
+  "bundle_guid": "HIDDEN",
+  "type": "conversation_tagging",
+  "scoring_mechanism": "ground_truth_tag_similarity_scoring",
+  "input": {
+    "guid": "HIDDEN",
+    "input_type": "conversation",
+    "data": {
+      "window_idx": -1,
+      "window": [
+        [
+          0,
+          "that is awesome . i have always had a love for technology ."
+        ],
+        [
+          1,
+          "tell me more about yourself"
+        ],
+        [
+          0,
+          "i really enjoy free diving , how about you , have any hobbies ?"
+        ],
+        [
+          1,
+          "i enjoy hanging with my mother she is my best friend"
+        ],
+        [
+          0,
+          "that is nice . moms are pretty cool too ."
+        ],
+        [
+          1,
+          "i am also fascinated with mermaids"
+        ]
+      ],
+      "participants": []
+    },
+    "input_categories": null
+  },
+  "prompt_chain": [
+    {
+      "prompt_template": "Analyze conversation in terms of topic interests of the participants. Analyze the conversation where <p0> has the questions and <p1> has the answers. Return comma-delimited tags. Only return the tags without any English commentary."
+    }
+  ],
+  "example_output": null
+}

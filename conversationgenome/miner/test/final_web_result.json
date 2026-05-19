@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-05-16T08:23:04.225960",
+  "task_type": "webpage_metadata_generation",
+  "result": {
+    "tags": [
+      "board of directors",
+      "priscilla rojas",
+      "timothy burke",
+      "brian golden",
+      "governor’s office",
+      "inclusionary zoning",
+      "affordable housing",
+      "chairman",
+      "housing policy",
+      "affordable housing finance",
+      "boston planning and development agency (bpda)",
+      "interim leadership",
+      "agency governance",
+      "financial incentives",
+      "market-rate development"
+    ],
+    "vectors": null,
+    "tag_count": 15,
+    "candidate_count": 15,
+    "original_tag_count": 20,
+    "max_final_tags": 15
+  }
+}
