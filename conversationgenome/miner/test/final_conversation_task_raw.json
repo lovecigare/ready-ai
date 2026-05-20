@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-05-19T19:12:44.216877",
+  "timestamp": "2026-05-20T15:37:19.053176",
   "task_type": "conversation_tagging",
   "task": {
-    "mode": "test",
+    "mode": "mainnet",
     "api_version": 2.1,
     "guid": "HIDDEN",
     "bundle_guid": "HIDDEN",
@@ -16,80 +16,74 @@
         "window": [
           [
             0,
-            "hi , how are you doing ? i am getting ready to do some cheetah chasing to stay in shape ."
-          ],
-          [
-            1,
-            "you must be very fast . hunting is one of my favorite hobbies ."
+            "Because as we know, there are so many ways to go off the rails in a variety of ways. But I also want to throw in the fact that as we are talking today, we are still in this world that is dominated by the COVID-19 epidemic. And that has completely changed what we have been doing for years as professionals. And we've had to adjust workflow. We've had to adjust the way we communicate with people. What the word community means to us in terms of implementation,"
           ],
           [
             0,
-            "i am ! for my hobby i like to do canning or some whittling ."
-          ],
-          [
-            1,
-            "i also remodel homes when i am not out bow hunting ."
+            "has adjusted could you give us some insight into how you're adjusting and how you help people think about doing data science well in this new environment yeah i actually think this is an unsolved problem and i'm glad we can talk about it because hopefully it'll get someone who is uh creative and excited about it thinking because this you know we're recording this podcast on zoom like this is not great"
           ],
           [
             0,
-            "that is neat . when i was in high school i placed 6th in 100m dash !"
-          ],
-          [
-            1,
-            "that is awesome . do you have a favorite season or time of year ?"
+            "This is not the end game. This is in no way as rewarding or, you know, as helpful as having a personal or in-person connection. And our, you know, data science community of practice has, there are a bunch of events people go to. And I always find that, you know, if you want to know what somebody did, you read their white papers or their publications and"
           ],
           [
             0,
-            "i do not . but i do have a favorite meat since that is all i eat exclusively ."
-          ],
-          [
-            1,
-            "what is your favorite meat to eat ?"
+            "If you want to know what they're doing now, you take them to coffee. If you want to know what ideas they're thinking about, but they haven't quite decided if they're good or bad yet, you have to really talk to them in a way where they're comfortable, usually at some sort of event. And now we're missing all of that. So we've lost that layer of connection. And I feel like we're also burning down a lot of the social capital we've built up before the COVID crisis."
           ],
           [
             0,
-            "i would have to say its prime rib . do you have any favorite foods ?"
-          ],
-          [
-            1,
-            "i like chicken or macaroni and cheese ."
+            "And so I think there is a wide open space for people who can figure out how we do data science together, how we continue to have this sort of open space to share and learn when we're dealing with the fact that we can't travel and mostly we have to stay apart from each other. And I wouldn't claim to have an answer, but I think it's an area where I would love to see a lot more attention."
           ],
           [
             0,
-            "do you have anything planned for today ? i think i am going to do some canning ."
-          ],
-          [
-            1,
-            "i am going to watch football . what are you canning ?"
+            "I agree. Last year as we were recording and talking about things, I know Daniel and I were always off to conferences. I live in Atlanta, but I was in New York often, occasionally meeting with you and moving around and having great conversations."
           ],
           [
             0,
-            "i think i will can some jam . do you also play footfall for fun ?"
+            "And so it has definitely been a challenge trying to bring the same level of quality into the conversation and the same level of sharing insights. Because when you're around the conference table, you know, it's so much easier to just hop up and hit the whiteboard and have those ideas sharing."
           ],
           [
-            1,
-            "if i have time outside of hunting and remodeling homes . which is not much !"
+            0,
+            "If you take that then to the next level and you're actually talking about producing, creating data science products and informing other products with your data science and contributing to that whole development effort, it's definitely gotten better."
+          ],
+          [
+            0,
+            "a little bit harder to get to those points quicker since then. And I was wondering, as someone who is certainly actively doing that now, how have you adjusted to that? How have you tried to ensure that you're able to get there successfully in the same way you have in the years before we got to this point?"
+          ],
+          [
+            0,
+            "Yeah, I wish I could say I'd solved it. But the things I've been thinking about are trying to observe what's missing. So, you know, one thing that has come up for me is that, you know, now that I have all of my meetings in this form through a screen, I've started to forget who I talk to about what."
           ]
         ],
         "participants": []
       },
-      "input_categories": null
+      "input_categories": [
+        "Coding"
+      ]
     },
     "prompt_chain": [
       {
         "step": 0,
-        "id": "dbd3f48b-8eb1-4107-8e6f-c97f091dbe93",
-        "crc": 0,
-        "title": "Local Conversation Tagging Prompt",
-        "name": "local_conversation_tagging_prompt",
-        "description": "Local prompt used for conversation tagging test task generation.",
-        "type": "prompt",
-        "input_path": "input.data.window",
+        "id": "12346546888",
+        "crc": 1321321,
+        "title": "Infer tags from a conversation window",
+        "name": "infer_tags_from_a_conversation_window",
+        "description": "Returns tags representing the conversation as a whole from the window received.",
+        "type": "inference",
+        "input_path": "conversation",
         "prompt_template": "Analyze conversation in terms of topic interests of the participants. Analyze the conversation (provided in structured XML format) where <p0> has the questions and <p1> has the answers. Return comma-delimited tags. Only return the tags without any English commentary.",
-        "output_variable": "tags",
-        "output_type": "tags"
+        "output_variable": "final_output",
+        "output_type": "List[str]"
       }
     ],
-    "example_output": null
+    "example_output": {
+      "tags": [
+        "guitar",
+        "barn",
+        "farm",
+        "nashville"
+      ],
+      "type": "List[str]"
+    }
   }
 }

@@ -1,25 +1,16 @@
 {
-  "timestamp": "2026-05-19T19:12:44.216877",
+  "timestamp": "2026-05-20T15:37:19.053176",
   "task_type": "conversation_tagging",
   "result": {
     "tags": [
-      "hunting",
-      "cheetah chasing",
-      "staying in shape",
-      "fast running",
-      "sports",
-      "season/time of year",
-      "meat preferences",
-      "prime rib",
-      "foods",
-      "role of foods",
-      "football",
-      "home remodeling",
-      "whittling",
-      "canning",
-      "jam",
-      "craft hobbies",
-      "outdoor activities"
+      "covid-19 impact on workflow",
+      "remote communication",
+      "data science community of practice",
+      "knowledge sharing",
+      "social capital loss",
+      "networking/events constraints",
+      "zoom/podcasting",
+      "collaboration on data science products"
     ],
     "vectors": null
   }

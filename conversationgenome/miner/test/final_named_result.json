@@ -1,24 +1,25 @@
 {
-  "timestamp": "2026-05-16T08:37:10.455072",
+  "timestamp": "2026-05-20T14:13:35.303284",
   "task_type": "named_entities_extraction",
   "result": {
     "tags": [
-      "councilmember lin",
-      "eddie lin",
       "dan strauss",
-      "dionne foster",
       "joy hollingsworth",
-      "alexis mercedes rinck",
-      "seattle municipal code",
-      "cb 121195",
-      "seattle",
+      "robert kettle",
+      "rob saka",
+      "maritza rivera",
       "seattle city council",
-      "land use and sustainability committee",
-      "city hall"
+      "native communities and tribal governments committee",
+      "council chamber",
+      "city hall",
+      "seattle",
+      "wa 98104",
+      "fifa world cup 2026",
+      "600 4th avenue"
     ],
     "vectors": null,
-    "tag_count": 12,
-    "candidate_count": 12,
+    "tag_count": 13,
+    "candidate_count": 13,
     "original_tag_count": 14,
     "max_final_tags": 16
   }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-05-16T08:57:34.111040",
+  "timestamp": "2026-05-20T13:46:24.658837",
   "task_type": "survey_tagging",
   "task": {
     "mode": "testnet",
@@ -13,7 +13,7 @@
       "input_type": "survey",
       "data": {
         "survey_question": "P9. Ud. dijo que su banco preferido es… (PROG. BANCO MENCIONADO EN P6) ¿Por qué razones prefiere ese banco? (RESPUESTA MULTIPLE, ESPONTÁNEA)",
-        "comment": "informa bien dan buena informaci!n de lo que necesite"
+        "comment": "por recomendacion de familiares"
       }
     },
     "prompt_chain": [
